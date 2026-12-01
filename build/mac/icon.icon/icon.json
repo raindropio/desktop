@@ -36,7 +36,7 @@
           },
           "glass-specializations" : [
             {
-              "value" : false
+              "value" : true
             },
             {
               "appearance" : "tinted",
@@ -117,7 +117,7 @@
       "shadow-specializations" : [
         {
           "value" : {
-            "kind" : "layer-color",
+            "kind" : "none",
             "opacity" : 1
           }
         },
